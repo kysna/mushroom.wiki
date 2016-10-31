@@ -9,3 +9,7 @@ The portal should contain a catalogue of mushrooms. The catalogue should be sear
 Use Case Diagram
 
 ![](https://github.com/kysna/mushroom/raw/master/documentation/MushroomHunterUseCase.jpg)
+
+Class Diagram
+
+![](https://github.com/kysna/mushroom/raw/master/documentation/ClassDiagram.png)
